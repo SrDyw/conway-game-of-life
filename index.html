@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de la Vida de Conway</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="top-bar">
+        <span>
+            <span class="label">Generación</span>
+            <span class="value" id="generation-counter">0</span>
+        </span>
+        <span>
+            <span class="label">Células</span>
+            <span class="value" id="cell-counter">0</span>
+        </span>
+        <span>
+            <span class="label">Zoom</span>
+            <span class="value" id="zoom-display">100%</span>
+        </span>
+    </div>
+
+    <canvas id="game-canvas"></canvas>
+
+    <div id="bottom-bar">
+        <button id="clear-button">✕ Limpiar</button>
+        <button id="start-button">▶ Iniciar</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
